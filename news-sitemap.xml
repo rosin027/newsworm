@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/afd-leaders-divided-over-migration-policy-and-deportations</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T10:03:49.758Z</news:publication_date>
+      <news:title>AfD Leaders Divided Over Migration Policy and Deportations</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/0fc4b0e7-c77a-409b-7e29-894a92fc8000/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/deutsche-bahn-staff-attacked-and-insulted-in-two-incidents</loc>
     <news:news>
       <news:publication>

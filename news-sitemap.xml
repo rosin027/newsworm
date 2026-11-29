@@ -108,19 +108,4 @@
     </image:image>
   </url>
 
-  <url>
-    <loc>https://www.newsworm.de/news/temu-to-make-returns-and-refunds-easier-for-eu-shoppers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T08:23:01.251Z</news:publication_date>
-      <news:title>Temu to Make Returns and Refunds Easier for EU Shoppers</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/fd2cecef-9315-499b-8c4f-7354a88a1300/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
 </urlset>

@@ -123,19 +123,4 @@
     </image:image>
   </url>
 
-  <url>
-    <loc>https://www.newsworm.de/news/alice-weidel-ukraine-war-russian-propaganda-criticism</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T11:57:24.020Z</news:publication_date>
-      <news:title>Alice Weidel Accused of Spreading Russian Propaganda</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/fab4220c-e4ec-4a05-1060-b9a809af3e00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
 </urlset>

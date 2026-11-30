@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/spd-greens-and-left-party-to-protest-against-afd-in-magdeburg</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T12:23:19.215Z</news:publication_date>
+      <news:title>SPD, Greens and Left Party to Protest Against AfD in Magdeburg</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/8573be04-c306-4e61-7cf6-59fa1a5d0b00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/christmas-fires-35-million-damage-germany</loc>
     <news:news>
       <news:publication>
@@ -105,21 +120,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/3571e43b-6562-402d-c2cf-8e14a98bc900/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/gta-vi-soundtrack-record-german-charts</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T12:22:27.376Z</news:publication_date>
-      <news:title>GTA VI Album Makes Record-Breaking Debut in Germany</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/fea14999-ad19-4917-efdd-741dc954a800/OpenGraph</image:loc>
     </image:image>
   </url>
 

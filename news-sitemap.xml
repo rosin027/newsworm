@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/germany-solar-subsidies-grid-reforms</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T08:59:58.068Z</news:publication_date>
+      <news:title>German Coalition Agrees on Solar Subsidies and Electricity Grid Rules</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/513a3f46-d55c-4106-99ae-1effe195a500/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/inflation-in-germany-november-2026</loc>
     <news:news>
       <news:publication>

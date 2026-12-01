@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/over-two-thirds-of-germans-support-nationwide-fireworks-ban</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T10:48:21.384Z</news:publication_date>
+      <news:title>Over Two-Thirds of Germans Support Nationwide Fireworks Ban</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/25eb193f-038e-46f1-11af-78dde942c300/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/plant-based-alternatives-cheaper-than-animal-products-germany</loc>
     <news:news>
       <news:publication>

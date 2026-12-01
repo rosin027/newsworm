@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/plant-based-foods-in-germany-are-now-7-cheaper</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T09:49:05.688Z</news:publication_date>
+      <news:title>Plant-Based Foods in Germany Are Now 7% Cheaper</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/9f5af95b-cc49-4a29-b16c-cd34908d9e00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/germany-solar-subsidies-grid-reforms</loc>
     <news:news>
       <news:publication>
@@ -135,21 +150,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/0fc4b0e7-c77a-409b-7e29-894a92fc8000/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/deutsche-bahn-staff-attacked-and-insulted-in-two-incidents</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T09:24:00.590Z</news:publication_date>
-      <news:title>Deutsche Bahn Staff Attacked and Insulted in Two Incidents</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/f132182a-4aae-4806-5f03-8357fbc67700/OpenGraph</image:loc>
     </image:image>
   </url>
 

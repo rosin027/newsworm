@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/ford-end-car-production-cologne-plant-2028</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T13:08:17.541Z</news:publication_date>
+      <news:title>Ford to End Car Production at Cologne Plant</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/0c36becb-c51b-4604-7ae0-bf29138a1d00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/over-two-thirds-of-germans-support-nationwide-fireworks-ban</loc>
     <news:news>
       <news:publication>

@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/meat-and-fish-off-the-menu-at-56-berlin-kitas-from-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T08:38:15.871Z</news:publication_date>
+      <news:title>Meat and Fish Off the Menu at 56 Berlin Kitas From 2027</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/ee3edc93-00db-4f14-4140-d93a1a274400/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/ford-end-car-production-cologne-plant-2028</loc>
     <news:news>
       <news:publication>
@@ -135,36 +150,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/bc45ba0f-1f27-468f-f134-2b91c16dfc00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/fire-at-hanover-student-dormitory-dozens-rescued</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T08:33:20.308Z</news:publication_date>
-      <news:title>Fire at Hanover Student Dormitory: Dozens Rescued</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/7800af8d-37cb-4129-35a9-3e58d11bfc00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/pension-reform-dispute-deepens-between-cdu-and-spd-in-germany</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T08:11:20.121Z</news:publication_date>
-      <news:title>Pension Reform Dispute Deepens Between CDU and SPD in Germany</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/bb5fb441-3dfc-4823-c581-1221cc997400/OpenGraph</image:loc>
     </image:image>
   </url>
 

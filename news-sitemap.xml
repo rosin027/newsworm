@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/german-embassy-in-kyiv-damaged-in-deadly-russian-drone-attack</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T08:25:14.257Z</news:publication_date>
+      <news:title>German Embassy in Kyiv Damaged in Deadly Russian Drone Attack</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/df690df7-0ac9-4870-ef14-ac160d311d00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/homeless-eu-migrants-face-deportation-push-in-germany</loc>
     <news:news>
       <news:publication>

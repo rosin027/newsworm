@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/germany-pension-contribution-increase-2028</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T14:33:50.355Z</news:publication_date>
+      <news:title>Pension Contributions Could Rise Due to Federal Funding Cut</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/8d611dfb-bf33-4384-fd76-70e8f19b8600/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/german-electricity-price-hits-record-as-wind-and-solar-fall-short</loc>
     <news:news>
       <news:publication>
@@ -120,21 +135,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/ee3edc93-00db-4f14-4140-d93a1a274400/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/ford-end-car-production-cologne-plant-2028</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T13:08:17.541Z</news:publication_date>
-      <news:title>Ford to End Car Production in Germany</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/0c36becb-c51b-4604-7ae0-bf29138a1d00/OpenGraph</image:loc>
     </image:image>
   </url>
 

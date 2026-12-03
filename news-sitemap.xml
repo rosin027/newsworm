@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/germany-seven-day-urgent-specialist-appointment-guarantee</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T09:56:28.639Z</news:publication_date>
+      <news:title>Germany Plans 7-Day Guarantee for Urgent Specialist Appointments</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/5f38a3e1-f8ae-4c81-01e6-72cc8fb33f00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/german-embassy-in-kyiv-damaged-in-deadly-russian-drone-attack</loc>
     <news:news>
       <news:publication>
@@ -120,36 +135,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/25eb193f-038e-46f1-11af-78dde942c300/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/plant-based-alternatives-cheaper-than-animal-products-germany</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T09:49:05.688Z</news:publication_date>
-      <news:title>Price Advantage of Plant-Based Alternatives Grows in Germany</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/9f5af95b-cc49-4a29-b16c-cd34908d9e00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/germany-solar-subsidies-grid-reforms</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T08:59:58.068Z</news:publication_date>
-      <news:title>German Coalition Agrees on Solar Subsidies and Electricity Grid Rules</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/513a3f46-d55c-4106-99ae-1effe195a500/OpenGraph</image:loc>
     </image:image>
   </url>
 

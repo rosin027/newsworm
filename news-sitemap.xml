@@ -138,19 +138,4 @@
     </image:image>
   </url>
 
-  <url>
-    <loc>https://www.newsworm.de/news/germany-fuel-price-cap-january</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T12:44:45.967Z</news:publication_date>
-      <news:title>German Cabinet Approves Fuel Price Cap</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/f12824dc-988c-479c-c651-674f77ba9300/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
 </urlset>

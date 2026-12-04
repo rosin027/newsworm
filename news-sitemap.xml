@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/youth-programs-participation-germany-2025</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T09:35:10.858Z</news:publication_date>
+      <news:title>More Young People Join Youth Activities Across Germany</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/b763a67f-2468-4647-54c3-304ef1f1e500/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/cheap-flights-in-germany-why-booking-early-matters</loc>
     <news:news>
       <news:publication>
@@ -135,21 +150,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/d4405e6f-6c64-4ff6-3308-79c37be62100/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/meat-and-fish-off-the-menu-at-56-berlin-kitas-from-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T08:38:15.871Z</news:publication_date>
-      <news:title>Meat and Fish Off the Menu at 56 Berlin Kitas From 2027</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/ee3edc93-00db-4f14-4140-d93a1a274400/OpenGraph</image:loc>
     </image:image>
   </url>
 

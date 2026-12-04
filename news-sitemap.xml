@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/cheap-flights-in-germany-why-booking-early-matters</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T07:58:51.820Z</news:publication_date>
+      <news:title>Cheap Flights in Germany: Why Booking Early Matters</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/a0ebd1bd-06c0-475d-8192-e0e36a051500/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/germany-pension-contribution-increase-2028</loc>
     <news:news>
       <news:publication>

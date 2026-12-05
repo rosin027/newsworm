@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/germany-gas-storage-levels-below-50-percent</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T09:20:12.861Z</news:publication_date>
+      <news:title>Gas Storage Levels Fall Below 50% in Germany</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/d25a8a33-508f-42e4-2579-4aaa4e07df00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/europeans-and-nato-urge-russia-to-hold-swift-talks-on-ukraine</loc>
     <news:news>
       <news:publication>

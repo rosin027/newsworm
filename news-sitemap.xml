@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/europeans-and-nato-urge-russia-to-hold-swift-talks-on-ukraine</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T09:10:13.619Z</news:publication_date>
+      <news:title>Europeans and NATO urge Russia to hold swift talks on Ukraine</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/45391e87-8678-4b68-7a47-fcc7a8b34e00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/could-temperatures-in-germany-drop-to-30-degc-this-winter</loc>
     <news:news>
       <news:publication>
@@ -90,51 +105,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/5f38a3e1-f8ae-4c81-01e6-72cc8fb33f00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/german-embassy-in-kyiv-damaged-in-deadly-russian-drone-attack</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T08:25:14.257Z</news:publication_date>
-      <news:title>German Embassy in Kyiv Damaged in Deadly Russian Drone Attack</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/df690df7-0ac9-4870-ef14-ac160d311d00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/homeless-eu-migrants-face-deportation-push-in-germany</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T15:10:26.422Z</news:publication_date>
-      <news:title>Homeless EU Migrants Face Deportation Push in Germany</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/917aebb4-85a1-4bbe-e573-622fea3a1d00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/cheaper-building-in-germany-cabinet-approves-draft-law</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T13:43:31.057Z</news:publication_date>
-      <news:title>Cheaper Building in Germany: Cabinet Approves Draft Law</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/eaa3631b-0e46-4780-b35a-260018371f00/OpenGraph</image:loc>
     </image:image>
   </url>
 

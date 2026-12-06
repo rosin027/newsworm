@@ -4,6 +4,51 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/german-retailers-report-weak-sales-ahead-of-second-advent</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T14:11:10.039Z</news:publication_date>
+      <news:title>German Retailers Report Weak Sales Ahead of Second Advent</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/e038acac-0a7b-4a00-7b0b-649eeda4b100/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.newsworm.de/news/former-german-minister-admits-nuclear-power-could-cut-costs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:15:04.788Z</news:publication_date>
+      <news:title>Former German Minister Admits Nuclear Power Could Cut Costs</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/ca9f6396-f80c-4f5c-7b4f-3e6ee7f50700/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.newsworm.de/news/mercedes-benz-reaches-agreement-on-jobs-pay-and-working-hours</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T09:58:31.580Z</news:publication_date>
+      <news:title>Mercedes-Benz Reaches Agreement on Jobs, Pay and Working Hours</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/f69a45b6-95d6-4801-4a2e-27ade0af5500/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/germany-gas-storage-levels-below-50-percent</loc>
     <news:news>
       <news:publication>
@@ -30,96 +75,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/45391e87-8678-4b68-7a47-fcc7a8b34e00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/could-temperatures-in-germany-drop-to-30-degc-this-winter</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T11:31:28.104Z</news:publication_date>
-      <news:title>Could Temperatures in Germany Drop to ?30 ?C This Winter?</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/e7b7a344-a949-4cd9-1ae6-d686d793c100/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/youth-programs-participation-germany-2025</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T09:35:10.858Z</news:publication_date>
-      <news:title>More Young People Join Youth Activities Across Germany</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/b763a67f-2468-4647-54c3-304ef1f1e500/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/cheap-flights-in-germany-why-booking-early-matters</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T07:58:51.820Z</news:publication_date>
-      <news:title>Cheap Flights in Germany: Why Booking Early Matters</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/a0ebd1bd-06c0-475d-8192-e0e36a051500/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/germany-pension-contribution-increase-2028</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T14:33:50.355Z</news:publication_date>
-      <news:title>Pension Contributions Could Rise Due to Federal Funding Cut</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/8d611dfb-bf33-4384-fd76-70e8f19b8600/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/german-electricity-price-hits-record-as-wind-and-solar-fall-short</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T12:41:09.473Z</news:publication_date>
-      <news:title>German Electricity Price Hits Record as Wind and Solar Fall Short</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/aeb7cb14-ad71-48d1-6b36-257ead15ff00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/germany-seven-day-urgent-specialist-appointment-guarantee</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T09:56:28.639Z</news:publication_date>
-      <news:title>Germany Plans 7-Day Guarantee for Urgent Specialist Appointments</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/5f38a3e1-f8ae-4c81-01e6-72cc8fb33f00/OpenGraph</image:loc>
     </image:image>
   </url>
 

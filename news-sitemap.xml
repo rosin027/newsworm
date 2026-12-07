@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/cdu-minister-president-candidate-saxony-anhalt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T09:50:17.837Z</news:publication_date>
+      <news:title>CDU To Put Forward Minister-President Candidate in Saxony-Anhalt</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/53ac1569-c8c3-4089-fdec-b3a211da9d00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/german-retailers-report-weak-sales-ahead-of-second-advent</loc>
     <news:news>
       <news:publication>
@@ -45,36 +60,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/f69a45b6-95d6-4801-4a2e-27ade0af5500/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/germany-gas-storage-levels-below-50-percent</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T09:20:12.861Z</news:publication_date>
-      <news:title>Gas Storage Levels Fall Below 50% in Germany</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/d25a8a33-508f-42e4-2579-4aaa4e07df00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/europeans-and-nato-urge-russia-to-hold-swift-talks-on-ukraine</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T09:10:13.619Z</news:publication_date>
-      <news:title>Europeans and NATO urge Russia to hold swift talks on Ukraine</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/45391e87-8678-4b68-7a47-fcc7a8b34e00/OpenGraph</image:loc>
     </image:image>
   </url>
 

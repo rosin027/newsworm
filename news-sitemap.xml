@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/germanys-white-tiger-online-predator-jailed-for-murder-of-us-teen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T12:43:39.470Z</news:publication_date>
+      <news:title>Germany&apos;s &apos;White Tiger&apos; Online Predator Jailed for Murder of US Teen</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/2412633f-4636-4062-cd99-ef0e26428b00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/gelsenkirchen-bank-heist-losses-150-million</loc>
     <news:news>
       <news:publication>

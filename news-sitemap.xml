@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/patients-without-referrals-may-pay-for-specialist-care-in-germany</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T09:44:20.813Z</news:publication_date>
+      <news:title>Patients Without Referrals May Pay for Specialist Care in Germany</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/464b2f62-ee49-4a5a-a403-e14e9cf35800/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/far-right-afd-on-brink-of-taking-power-in-saxony-anhalt</loc>
     <news:news>
       <news:publication>

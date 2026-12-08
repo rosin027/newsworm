@@ -153,19 +153,4 @@
     </image:image>
   </url>
 
-  <url>
-    <loc>https://www.newsworm.de/news/mercedes-benz-reaches-agreement-on-jobs-pay-and-working-hours</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T09:58:31.580Z</news:publication_date>
-      <news:title>Mercedes-Benz Reaches Agreement on Jobs, Pay and Working Hours</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/f69a45b6-95d6-4801-4a2e-27ade0af5500/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
 </urlset>

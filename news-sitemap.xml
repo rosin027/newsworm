@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/germany-pension-reform-delayed-coalition-dispute</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T16:54:34.109Z</news:publication_date>
+      <news:title>CDU and SPD Disagreements Stall Germany&apos;s Pension Reform</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/ee341599-7806-41de-6079-7912b7480400/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/afd-first-state-premier-saxony-anhalt</loc>
     <news:news>
       <news:publication>
@@ -135,36 +150,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/53ac1569-c8c3-4089-fdec-b3a211da9d00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/german-retailers-report-weak-sales-ahead-of-second-advent</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T14:11:10.039Z</news:publication_date>
-      <news:title>German Retailers Report Weak Sales Ahead of Second Advent</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/e038acac-0a7b-4a00-7b0b-649eeda4b100/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/former-german-minister-admits-nuclear-power-could-cut-costs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T13:15:04.788Z</news:publication_date>
-      <news:title>Former German Minister Admits Nuclear Power Could Cut Costs</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/ca9f6396-f80c-4f5c-7b4f-3e6ee7f50700/OpenGraph</image:loc>
     </image:image>
   </url>
 

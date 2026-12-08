@@ -4,14 +4,14 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
-    <loc>https://www.newsworm.de/news/far-right-afd-on-brink-of-taking-power-in-east-german-state-</loc>
+    <loc>https://www.newsworm.de/news/far-right-afd-on-brink-of-taking-power-in-saxony-anhalt</loc>
     <news:news>
       <news:publication>
         <news:name>Newsworm.de</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-08T08:39:59.416Z</news:publication_date>
-      <news:title>Far-right AfD on brink of taking power in east German state </news:title>
+      <news:title>Far-right AfD on brink of taking power in Saxony-Anhalt</news:title>
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/2afcb4b9-b0c7-4c9f-4f04-b13fa2111900/OpenGraph</image:loc>

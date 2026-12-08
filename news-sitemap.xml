@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/germany-records-highest-corporate-insolvencies-since-2012</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T16:59:11.134Z</news:publication_date>
+      <news:title>Germany Records Highest Corporate Insolvencies Since 2012</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/27172f08-6e07-4713-dde8-b3308bb39d00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/germany-pension-reform-delayed-coalition-dispute</loc>
     <news:news>
       <news:publication>

@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/germanys-electrified-far-right-afd-urges-end-to-firewall-isolation</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T14:16:25.021Z</news:publication_date>
+      <news:title>Germany&apos;s &apos;electrified&apos; far-right AfD urges end to firewall isolation</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/b55aa24b-1917-4d4e-9898-343f5b16e100/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/cdu-csu-and-spd-move-to-scrap-noon-fuel-price-hike-rule</loc>
     <news:news>
       <news:publication>

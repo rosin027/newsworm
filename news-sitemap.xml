@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/deutsche-bahn-plans-comfort-upgrades-for-ice-trains</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T13:09:51.010Z</news:publication_date>
+      <news:title>Deutsche Bahn Plans Comfort Upgrades for ICE Trains</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/999d683f-02f4-40c1-d25e-545e50eff200/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/germany-renewable-energy-electricity-record-2026</loc>
     <news:news>
       <news:publication>
@@ -135,51 +150,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/c9e6b425-49e6-494d-5636-824611813000/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/germanys-white-tiger-online-predator-jailed-for-murder-of-us-teen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T12:43:39.470Z</news:publication_date>
-      <news:title>Germany&apos;s &apos;White Tiger&apos; Online Predator Jailed for Murder of US Teen</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/2412633f-4636-4062-cd99-ef0e26428b00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/gelsenkirchen-bank-heist-losses-150-million</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T12:22:28.028Z</news:publication_date>
-      <news:title>Gelsenkirchen Bank Heist: Damage Exceeds ?150 Million</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/114f01ab-ad27-45db-4b14-1c2ab39f2f00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/binge-drinking-among-children-and-teens-rises-in-germany</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T11:04:21.358Z</news:publication_date>
-      <news:title>Binge Drinking Among Children and Teens Rises in Germany</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/e3c8df84-59a7-40a1-6860-9fac05fb7f00/OpenGraph</image:loc>
     </image:image>
   </url>
 

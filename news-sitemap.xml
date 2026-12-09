@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/cdu-csu-and-spd-move-to-scrap-noon-fuel-price-hike-rule</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T13:26:25.770Z</news:publication_date>
+      <news:title>CDU/CSU and SPD Move to Scrap Noon Fuel Price Hike Rule</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/34ed9c71-bf2b-4107-f645-86e6e40aeb00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/deutsche-bahn-plans-comfort-upgrades-for-ice-trains</loc>
     <news:news>
       <news:publication>

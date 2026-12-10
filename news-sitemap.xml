@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/volkswagen-50000-euro-exit-bonuses-job-cuts</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T09:05:05.844Z</news:publication_date>
+      <news:title>Volkswagen Offers 50,000? Bonuses to Step Up Layoffs</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/92dac2c9-7644-4409-0a7d-09c2f191e700/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/more-than-520-000-people-homeless-in-germany</loc>
     <news:news>
       <news:publication>
@@ -165,21 +180,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/464b2f62-ee49-4a5a-a403-e14e9cf35800/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/far-right-afd-on-brink-of-taking-power-in-saxony-anhalt</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T08:39:59.416Z</news:publication_date>
-      <news:title>Far-right AfD on brink of taking power in Saxony-Anhalt</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/2afcb4b9-b0c7-4c9f-4f04-b13fa2111900/OpenGraph</image:loc>
     </image:image>
   </url>
 

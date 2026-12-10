@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/germany-afd-ban-debate-ulrich-siegmund</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T12:18:27.451Z</news:publication_date>
+      <news:title>AfD Ban Debate Grows After Party Enters State Government</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/196bfc85-0f0a-44d6-8bad-ce46707db800/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/germany-opt-out-organ-donation-system-2030</loc>
     <news:news>
       <news:publication>
@@ -165,36 +180,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/742efcf5-0960-4e7e-95d1-35678ecb7400/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/afds-ulrich-siegmund-fails-to-win-first-vote-in-saxony-anhalt</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:50:56.043Z</news:publication_date>
-      <news:title>AfD&apos;s Ulrich Siegmund Fails to Win First Vote in Saxony-Anhalt</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/0d9ddd2b-6478-443a-97b7-d58e46424700/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/patients-without-referrals-may-pay-for-specialist-care-in-germany</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:44:20.813Z</news:publication_date>
-      <news:title>Patients Without Referrals May Pay for Specialist Care in Germany</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/464b2f62-ee49-4a5a-a403-e14e9cf35800/OpenGraph</image:loc>
     </image:image>
   </url>
 

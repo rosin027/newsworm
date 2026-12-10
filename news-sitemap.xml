@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/afd-public-broadcasting-treaties-saxony-anhalt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T16:41:14.490Z</news:publication_date>
+      <news:title>AfD Proposes Ending Public Broadcasting in Saxony-Anhalt</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/1b825be3-bc69-4ced-0f6a-02f3757dbe00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/eu-deal-digital-euro-2029-launch</loc>
     <news:news>
       <news:publication>
@@ -165,21 +180,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/27172f08-6e07-4713-dde8-b3308bb39d00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/germany-pension-reform-delayed-coalition-dispute</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T16:54:34.109Z</news:publication_date>
-      <news:title>CDU and SPD Disagreements Stall Germany&apos;s Pension Reform</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/ee341599-7806-41de-6079-7912b7480400/OpenGraph</image:loc>
     </image:image>
   </url>
 

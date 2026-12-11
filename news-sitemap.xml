@@ -168,19 +168,4 @@
     </image:image>
   </url>
 
-  <url>
-    <loc>https://www.newsworm.de/news/germany-renewable-energy-electricity-record-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T10:34:30.366Z</news:publication_date>
-      <news:title>Germany&apos;s Renewable Energy Share Hits Record 59% in 2026</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/874e59f8-0125-4bc8-de36-972a02c63100/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
 </urlset>

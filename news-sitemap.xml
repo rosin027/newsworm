@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/bundestag-approves-first-stage-of-long-term-care-reform</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T14:36:21.244Z</news:publication_date>
+      <news:title>Bundestag Approves First Stage of Long-Term Care Reform</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/3e3a47e3-55b6-47f8-c8ab-29098d7a0400/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/healthcare-fraud-causes-millions-in-losses-in-germany</loc>
     <news:news>
       <news:publication>
@@ -135,51 +150,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/84a28888-0c88-434c-506b-ad7bc8fd7700/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/germanys-electrified-far-right-afd-urges-end-to-firewall-isolation</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T14:16:25.021Z</news:publication_date>
-      <news:title>Germany&apos;s &apos;electrified&apos; far-right AfD urges end to firewall isolation</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/b55aa24b-1917-4d4e-9898-343f5b16e100/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/cdu-csu-and-spd-move-to-scrap-noon-fuel-price-hike-rule</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T13:26:25.770Z</news:publication_date>
-      <news:title>CDU/CSU and SPD Move to Scrap Noon Fuel Price Hike Rule</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/34ed9c71-bf2b-4107-f645-86e6e40aeb00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/deutsche-bahn-plans-comfort-upgrades-for-ice-trains</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T13:09:51.010Z</news:publication_date>
-      <news:title>Deutsche Bahn Plans Comfort Upgrades for ICE Trains</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/999d683f-02f4-40c1-d25e-545e50eff200/OpenGraph</image:loc>
     </image:image>
   </url>
 

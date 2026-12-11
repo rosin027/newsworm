@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/merz-meeting-afd-premier-siegmund-state-leaders-cooperation</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T08:53:43.916Z</news:publication_date>
+      <news:title>Merz Says Meeting With AfD Premier Was ?Not Normal? but Professional</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/080c3c63-d503-4f0d-1f39-ac907665c600/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/afd-public-broadcasting-treaties-saxony-anhalt</loc>
     <news:news>
       <news:publication>
@@ -150,21 +165,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/874e59f8-0125-4bc8-de36-972a02c63100/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/call-to-abolish-refugee-residence-requirement-in-saxony-anhalt</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T17:10:22.064Z</news:publication_date>
-      <news:title>Call to Abolish Refugee Residence Requirement in Saxony-Anhalt</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/144aadd1-d506-4e10-789b-2670ecbc9000/OpenGraph</image:loc>
     </image:image>
   </url>
 

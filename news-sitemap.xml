@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/lars-klingbeil-is-stepping-down-as-spd-chairman</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T09:11:46.340Z</news:publication_date>
+      <news:title>Lars Klingbeil Is Stepping Down as SPD Chairman</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/c41c0651-bf98-4e58-4c07-fc206743a200/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/bundestag-approves-first-stage-of-long-term-care-reform</loc>
     <news:news>
       <news:publication>
@@ -105,51 +120,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/196bfc85-0f0a-44d6-8bad-ce46707db800/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/germany-opt-out-organ-donation-system-2030</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T09:19:09.835Z</news:publication_date>
-      <news:title>Organ Donation in Germany: New Opt-Out Rules from 2030</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/b3bd8f05-e3a1-4454-4a37-95b345d56000/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/volkswagen-50000-euro-exit-bonuses-job-cuts</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T09:05:05.844Z</news:publication_date>
-      <news:title>Volkswagen Offers 50,000? Bonuses to Step Up Layoffs</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/92dac2c9-7644-4409-0a7d-09c2f191e700/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/more-than-520-000-people-homeless-in-germany</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T16:30:43.806Z</news:publication_date>
-      <news:title>More Than 520,000 People Homeless in Germany</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/84a28888-0c88-434c-506b-ad7bc8fd7700/OpenGraph</image:loc>
     </image:image>
   </url>
 

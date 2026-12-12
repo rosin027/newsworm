@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/protests-in-40-cities-against-the-afd-government-in-saxony-anhalt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T14:06:56.017Z</news:publication_date>
+      <news:title>Protests in 40+ Cities Against the AfD Government in Saxony-Anhalt</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/a6b2bd6b-5eb3-40b4-9eda-98d408c5aa00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/cologne-christmas-market-attack-plot-suspect-detained</loc>
     <news:news>
       <news:publication>
@@ -120,36 +135,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/1b825be3-bc69-4ced-0f6a-02f3757dbe00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/eu-deal-digital-euro-2029-launch</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T13:39:16.303Z</news:publication_date>
-      <news:title>EU Seals Deal on Digital Euro to Cut Dependence on US</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/722eabf6-b7b9-44e2-9c68-c751dc6c5a00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/germany-afd-ban-debate-ulrich-siegmund</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T12:18:27.451Z</news:publication_date>
-      <news:title>AfD Ban Debate Grows After Party Enters State Government</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/196bfc85-0f0a-44d6-8bad-ce46707db800/OpenGraph</image:loc>
     </image:image>
   </url>
 

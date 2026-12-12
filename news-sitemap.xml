@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/cologne-christmas-market-attack-plot-suspect-detained</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T11:02:09.730Z</news:publication_date>
+      <news:title>Cologne Christmas Market: Man Held Over Suspected Attack Plot</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/f059dc58-4b09-4fa7-c4c4-b9794b5de300/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/volkswagen-plans-to-develop-its-own-chips-in-dresden</loc>
     <news:news>
       <news:publication>

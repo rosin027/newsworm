@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/snow-ice-and-storm-gusts-sweep-across-germany</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T07:59:53.251Z</news:publication_date>
+      <news:title>Snow, Ice and Storm Gusts Sweep Across Germany</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/e1c368c8-8452-40be-b175-361439ddac00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/germans-hold-mass-protests-against-far-right</loc>
     <news:news>
       <news:publication>

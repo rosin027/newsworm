@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/germanys-rent-rules-face-overhaul-30-expert-proposals</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:47:04.094Z</news:publication_date>
+      <news:title>Germany&apos;s Rent Rules Face Overhaul: 30 Expert Proposals</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/bca19cef-c552-444a-4636-052b4ed66a00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/schwesig-and-heil-gain-support-for-spd-party-leadership</loc>
     <news:news>
       <news:publication>
@@ -105,21 +120,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/a6b2bd6b-5eb3-40b4-9eda-98d408c5aa00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/cologne-christmas-market-attack-plot-suspect-detained</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T11:02:09.730Z</news:publication_date>
-      <news:title>Cologne Christmas Market: Man Held Over Suspected Attack Plot</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/f059dc58-4b09-4fa7-c4c4-b9794b5de300/OpenGraph</image:loc>
     </image:image>
   </url>
 

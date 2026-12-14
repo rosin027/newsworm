@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/ecb-to-unveil-new-euro-banknote-designs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T15:40:02.136Z</news:publication_date>
+      <news:title>ECB to Unveil New Euro Banknote Designs</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/a9e07582-aea6-4e63-9edc-fc1ee507d300/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/11-german-health-insurance-companies-to-cut-contributions-in-2027</loc>
     <news:news>
       <news:publication>
@@ -120,21 +135,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/b5f16aef-d04c-4656-f9e5-9d5a93cf6900/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/protests-in-40-cities-against-the-afd-government-in-saxony-anhalt</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T14:06:56.017Z</news:publication_date>
-      <news:title>Protests in 40+ Cities Against the AfD Government in Saxony-Anhalt</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/a6b2bd6b-5eb3-40b4-9eda-98d408c5aa00/OpenGraph</image:loc>
     </image:image>
   </url>
 

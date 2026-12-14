@@ -4,14 +4,14 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
-    <loc>https://www.newsworm.de/news/two-dead-27-injured-in-bus-crash-on-a24-motorway</loc>
+    <loc>https://www.newsworm.de/news/two-dead-27-injured-in-bus-crash-on-a24-autobahn</loc>
     <news:news>
       <news:publication>
         <news:name>Newsworm.de</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-14T06:57:37.528Z</news:publication_date>
-      <news:title>Two Dead, 27 Injured in Bus Crash on A24 Motorway</news:title>
+      <news:title>Two Dead, 27 Injured in Bus Crash on A24 Autobahn</news:title>
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/c28d2b4f-99ae-457a-96a4-261e9c349100/OpenGraph</image:loc>

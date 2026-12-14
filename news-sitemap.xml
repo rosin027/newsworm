@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/afd-end-public-broadcasting-saxony-anhalt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T16:35:40.669Z</news:publication_date>
+      <news:title>Could the AfD Scrap Saxony-Anhalt&apos;s Public Broadcasting Treaties?</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/a189ec44-5d50-43a4-30aa-23ec819fe200/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/ecb-to-unveil-new-euro-banknote-designs</loc>
     <news:news>
       <news:publication>

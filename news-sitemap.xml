@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/health-insurance-reform-stage-2-new-fees-and-deductibles</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T14:55:35.502Z</news:publication_date>
+      <news:title>Health Insurance Reform Stage 2: New Fees and Deductibles</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/5fca260b-3ff8-4616-0e40-afc1ade3a700/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/afd-remigration-office-saxony-anhalt</loc>
     <news:news>
       <news:publication>

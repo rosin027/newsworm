@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/afd-remigration-office-saxony-anhalt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:55:55.631Z</news:publication_date>
+      <news:title>AfD&apos;s Siegmund to Open &quot;Remigration&quot; Office in Saxony-Anhalt</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/f223e71b-af5f-4fa6-0c73-d0776834c000/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/germany-delays-income-tax-and-labour-reforms-until-2027</loc>
     <news:news>
       <news:publication>

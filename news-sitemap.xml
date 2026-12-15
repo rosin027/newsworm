@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/germany-supermarket-own-label-products-sales</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T09:54:11.964Z</news:publication_date>
+      <news:title>Cheaper Supermarket Brands Gain Popularity in Germany</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/0615218f-36ba-4b31-ee7e-138842a46d00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/european-leaders-condemn-putin-over-ukraine-war-at-g20</loc>
     <news:news>
       <news:publication>

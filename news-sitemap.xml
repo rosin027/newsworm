@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/european-leaders-condemn-putin-over-ukraine-war-at-g20</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T07:31:13.598Z</news:publication_date>
+      <news:title>European Leaders Condemn Putin Over Ukraine War at G20</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/3f5d6004-3bf1-4b23-0f5f-169a3fa17100/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/afd-end-public-broadcasting-saxony-anhalt</loc>
     <news:news>
       <news:publication>
@@ -135,21 +150,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/e1c368c8-8452-40be-b175-361439ddac00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/germans-hold-mass-protests-against-far-right</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T07:28:17.047Z</news:publication_date>
-      <news:title>Germans Hold Mass Protests Against Far Right</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/b5f16aef-d04c-4656-f9e5-9d5a93cf6900/OpenGraph</image:loc>
     </image:image>
   </url>
 

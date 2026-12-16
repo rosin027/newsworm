@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/germany-500-billion-special-fund-projects-database</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T13:41:52.676Z</news:publication_date>
+      <news:title>Germany Publishes Database of ?500B Special Fund Projects</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/90f384a2-1c48-4ac7-ce33-5124318d7100/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/europe-approves-first-budget-for-its-own-space-programme</loc>
     <news:news>
       <news:publication>
@@ -165,36 +180,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/d355d112-dafb-4ff4-2985-d44983883800/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/11-german-health-insurance-companies-to-cut-contributions-in-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T12:53:37.678Z</news:publication_date>
-      <news:title>11 German Health Insurance Companies to Cut Contributions in 2027</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/8725eed8-e347-4159-550e-5a9c51f66500/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/germanys-rent-rules-face-overhaul-30-expert-proposals</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T11:47:04.094Z</news:publication_date>
-      <news:title>Germany&apos;s Rent Rules Face Overhaul: 30 Expert Proposals</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/bca19cef-c552-444a-4636-052b4ed66a00/OpenGraph</image:loc>
     </image:image>
   </url>
 

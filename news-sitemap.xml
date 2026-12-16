@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/europe-approves-first-budget-for-its-own-space-programme</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T10:57:13.670Z</news:publication_date>
+      <news:title>Europe Approves First Budget for Its Own Space Programme</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/2f234edc-7052-4d15-9e5b-f9f03fbe6100/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/delivering-gifts-too-quickly-st-nicholas-caught-speeding-in-germany</loc>
     <news:news>
       <news:publication>
@@ -180,21 +195,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/bca19cef-c552-444a-4636-052b4ed66a00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/schwesig-and-heil-gain-support-for-spd-party-leadership</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T10:37:27.002Z</news:publication_date>
-      <news:title>Schwesig and Heil Gain Support for SPD Party Leadership</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/fba0be0d-e033-411d-777a-0be6be81ac00/OpenGraph</image:loc>
     </image:image>
   </url>
 

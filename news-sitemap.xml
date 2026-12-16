@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/eu-india-trade-deal-signed</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T17:44:12.101Z</news:publication_date>
+      <news:title>&apos;Mother of All Deals&apos;: EU and India Sign Landmark Trade Deal</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/fe0e3cc9-f61e-4afe-d744-65072c0f9300/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/afd-passes-law-to-end-mdr-contract-in-saxony-anhalt</loc>
     <news:news>
       <news:publication>
@@ -180,21 +195,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/3f5d6004-3bf1-4b23-0f5f-169a3fa17100/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/afd-end-public-broadcasting-saxony-anhalt</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T16:35:40.669Z</news:publication_date>
-      <news:title>Could the AfD Scrap Saxony-Anhalt&apos;s Public Broadcasting Treaties?</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/a189ec44-5d50-43a4-30aa-23ec819fe200/OpenGraph</image:loc>
     </image:image>
   </url>
 

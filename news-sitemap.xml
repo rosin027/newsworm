@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/afd-passes-law-to-end-mdr-contract-in-saxony-anhalt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:00:14.759Z</news:publication_date>
+      <news:title>AfD Passes Law to End MDR Contract in Saxony-Anhalt</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/386e72dd-d555-4d6b-5285-57ba1a6df100/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/germany-500-billion-special-fund-projects-database</loc>
     <news:news>
       <news:publication>
@@ -180,21 +195,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/a189ec44-5d50-43a4-30aa-23ec819fe200/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/ecb-to-unveil-new-euro-banknote-designs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T15:40:02.136Z</news:publication_date>
-      <news:title>New Euro Notes to Feature Birds and Rivers, ECB Reveals Designs</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/d355d112-dafb-4ff4-2985-d44983883800/OpenGraph</image:loc>
     </image:image>
   </url>
 

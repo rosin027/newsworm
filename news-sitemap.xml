@@ -79,6 +79,21 @@
   </url>
 
   <url>
+    <loc>https://www.newsworm.de/news/germany-digital-driving-license-i-kfz-app</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:54:24.007Z</news:publication_date>
+      <news:title>Digital Driving License Launches in Germany: Who Can Use It &amp; How</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/383a9c2c-57aa-4702-d83d-fe7a8b716300/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/health-insurance-reform-stage-2-new-fees-and-deductibles</loc>
     <news:news>
       <news:publication>

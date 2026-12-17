@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/spd-nominates-hubertus-heil-as-co-chair-alongside-schwesig</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T09:25:32.802Z</news:publication_date>
+      <news:title>SPD Nominates Hubertus Heil as Co-Chair Alongside Schwesig</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/0e4d74f8-d2d3-4713-63ae-35f54d875700/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/bsi-warns-android-users-keenadu-malware</loc>
     <news:news>
       <news:publication>

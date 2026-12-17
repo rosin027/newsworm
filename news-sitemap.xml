@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/bsi-warns-android-users-keenadu-malware</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T07:33:03.055Z</news:publication_date>
+      <news:title>Germany Notifies Android Users of Malware Infections on Devices</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/895fc6e9-d744-42f6-f8e8-8f5c527a7800/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/eu-india-trade-deal-signed</loc>
     <news:news>
       <news:publication>
@@ -180,21 +195,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/0615218f-36ba-4b31-ee7e-138842a46d00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/european-leaders-condemn-putin-over-ukraine-war-at-g20</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T07:31:13.598Z</news:publication_date>
-      <news:title>European Leaders Condemn Putin Over Ukraine War at G20</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/3f5d6004-3bf1-4b23-0f5f-169a3fa17100/OpenGraph</image:loc>
     </image:image>
   </url>
 

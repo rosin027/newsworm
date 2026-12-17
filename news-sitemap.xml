@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/afd-ban-pressure-mounts-to-start-proceedings-without-delay</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T13:50:37.502Z</news:publication_date>
+      <news:title>AfD Ban: Pressure Mounts to Start Proceedings Without Delay</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/6063136f-1b83-4472-f95c-83dddc4b7d00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/ukraine-to-receive-6-000-german-hx-2-combat-drones</loc>
     <news:news>
       <news:publication>
@@ -180,21 +195,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/5fca260b-3ff8-4616-0e40-afc1ade3a700/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/afd-remigration-office-saxony-anhalt</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T12:55:55.631Z</news:publication_date>
-      <news:title>AfD&apos;s Siegmund to Open &quot;Remigration&quot; Office in Saxony-Anhalt</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/f223e71b-af5f-4fa6-0c73-d0776834c000/OpenGraph</image:loc>
     </image:image>
   </url>
 

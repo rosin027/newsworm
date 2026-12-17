@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/ukraine-to-receive-6-000-german-hx-2-combat-drones</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T11:22:17.319Z</news:publication_date>
+      <news:title>Ukraine to Receive 6,000 German HX-2 Combat Drones</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/c01cf0a9-1983-42de-97fd-0df4f802a800/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/spd-nominates-hubertus-heil-as-co-chair-alongside-schwesig</loc>
     <news:news>
       <news:publication>

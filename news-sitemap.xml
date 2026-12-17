@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/ecb-hikes-interest-rates-again-amid-persistent-energy-shock</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:32:34.626Z</news:publication_date>
+      <news:title>ECB Hikes Interest Rates Again Amid &apos;Persistent&apos; Energy Shock</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/61c97a9a-3389-4a8d-448c-dd1799072b00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/afd-ban-pressure-mounts-to-start-proceedings-without-delay</loc>
     <news:news>
       <news:publication>

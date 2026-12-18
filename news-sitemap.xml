@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/german-bundestag-passes-new-tenant-protection-rules</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T08:48:24.347Z</news:publication_date>
+      <news:title>German Bundestag Passes New Tenant Protection Rules</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/4652d231-c914-42cc-79d7-453bc1d39100/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/ecb-hikes-interest-rates-again-amid-persistent-energy-shock</loc>
     <news:news>
       <news:publication>
@@ -150,66 +165,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/be21bf9b-be78-4173-9f2f-8c445b7d5500/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/merz-says-russia-is-becoming-increasingly-isolated</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T08:02:32.492Z</news:publication_date>
-      <news:title>Merz Says Russia Is Becoming Increasingly Isolated</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/223a8435-2087-4261-6703-f10c21e1c200/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/afd-ban-debate-gains-momentum-after-new-intelligence-report</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T07:29:08.542Z</news:publication_date>
-      <news:title>AfD Ban Debate Gains Momentum After New Intelligence Report</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/510bcc45-49ef-4817-c4b3-edfc013b1000/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/germany-digital-driving-license-i-kfz-app</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T20:54:24.007Z</news:publication_date>
-      <news:title>Digital Driving License Launches in Germany: Who Can Use It &amp; How</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/383a9c2c-57aa-4702-d83d-fe7a8b716300/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/health-insurance-reform-stage-2-new-fees-and-deductibles</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T14:55:35.502Z</news:publication_date>
-      <news:title>Health Insurance Reform Stage 2: New Fees and Deductibles</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/5fca260b-3ff8-4616-0e40-afc1ade3a700/OpenGraph</image:loc>
     </image:image>
   </url>
 

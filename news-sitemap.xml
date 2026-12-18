@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/bundesrat-review-possible-afd-ban-germany</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T12:25:13.286Z</news:publication_date>
+      <news:title>Bundesrat Approves Review of Possible AfD Ban</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/9a556e08-5341-4d05-ded0-ccfa8a1d8700/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/deutsche-post-letter-parcel-price-increase-2027</loc>
     <news:news>
       <news:publication>

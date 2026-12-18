@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/fuel-price-cap-in-germany-new-rules-start-in-january</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T10:03:32.969Z</news:publication_date>
+      <news:title>Fuel Price Cap in Germany: New Rules Start in January</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/The Bundesrat (Federal Council) has approved the introduction of the fuel price cap in January. The upper house of parliament decided on Friday not to convene the mediation committee and then voted in favor of the law by a majority. - AFP/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/german-bundestag-passes-new-tenant-protection-rules</loc>
     <news:news>
       <news:publication>

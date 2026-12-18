@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/deutsche-post-letter-parcel-price-increase-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T11:09:56.132Z</news:publication_date>
+      <news:title>Deutsche Post Raises Letter and Parcel Postage Prices in 2027</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/25b13876-a3d7-4dea-9842-e607d0a40400/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/fuel-price-cap-in-germany-new-rules-start-in-january</loc>
     <news:news>
       <news:publication>
@@ -150,36 +165,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/90f384a2-1c48-4ac7-ce33-5124318d7100/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/europe-approves-first-budget-for-its-own-space-programme</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T10:57:13.670Z</news:publication_date>
-      <news:title>Europe Approves First Budget for Its Own Space Programme</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/2f234edc-7052-4d15-9e5b-f9f03fbe6100/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/delivering-gifts-too-quickly-st-nicholas-caught-speeding-in-germany</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T10:35:33.763Z</news:publication_date>
-      <news:title>Delivering Gifts Too Quickly: St. Nicholas Caught Speeding in Germany</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/be21bf9b-be78-4173-9f2f-8c445b7d5500/OpenGraph</image:loc>
     </image:image>
   </url>
 

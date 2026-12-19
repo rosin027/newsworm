@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/berlin-marks-10-years-since-christmas-market-attack</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T12:41:06.744Z</news:publication_date>
+      <news:title>Berlin Marks 10 Years Since Christmas Market Attack</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/d9fa3154-60e6-4ca1-7c05-ebddf4177900/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/two-killed-in-ice-train-and-car-collision-near-potsdam</loc>
     <news:news>
       <news:publication>
@@ -120,36 +135,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/6063136f-1b83-4472-f95c-83dddc4b7d00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/ukraine-to-receive-6-000-german-hx-2-combat-drones</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T11:22:17.319Z</news:publication_date>
-      <news:title>Ukraine to Receive 6,000 German HX-2 Combat Drones</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/c01cf0a9-1983-42de-97fd-0df4f802a800/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/spd-nominates-hubertus-heil-as-co-chair-alongside-schwesig</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T09:25:32.802Z</news:publication_date>
-      <news:title>SPD Nominates Hubertus Heil as Co-Chair Alongside Schwesig</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/0e4d74f8-d2d3-4713-63ae-35f54d875700/OpenGraph</image:loc>
     </image:image>
   </url>
 

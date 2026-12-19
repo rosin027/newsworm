@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/cdu-csu-spd-and-greens-nominate-aigner-for-german-presidency</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T08:12:23.960Z</news:publication_date>
+      <news:title>CDU/CSU, SPD and Greens Nominate Aigner for German Presidency</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/6578f838-5e89-402b-1edc-6b336fea8300/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/bundesrat-review-possible-afd-ban-germany</loc>
     <news:news>
       <news:publication>
@@ -120,66 +135,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/0e4d74f8-d2d3-4713-63ae-35f54d875700/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/bsi-warns-android-users-keenadu-malware</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T07:33:03.055Z</news:publication_date>
-      <news:title>Germany Notifies Android Users of Malware Infections on Devices</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/895fc6e9-d744-42f6-f8e8-8f5c527a7800/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/eu-india-trade-deal-signed</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:44:12.101Z</news:publication_date>
-      <news:title>&apos;Mother of All Deals&apos;: EU and India Sign Landmark Trade Deal</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/fe0e3cc9-f61e-4afe-d744-65072c0f9300/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/afd-passes-law-to-end-mdr-contract-in-saxony-anhalt</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:00:14.759Z</news:publication_date>
-      <news:title>Saxony-Anhalt to Scrap Public Broadcasting Treaties</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/386e72dd-d555-4d6b-5285-57ba1a6df100/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/germany-500-billion-special-fund-projects-database</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T13:41:52.676Z</news:publication_date>
-      <news:title>Germany Publishes Database of ?500B Special Fund Projects</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/90f384a2-1c48-4ac7-ce33-5124318d7100/OpenGraph</image:loc>
     </image:image>
   </url>
 

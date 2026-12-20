@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/berlin-arrests-islamist-ahead-of-breitscheidplatz-attack-anniversary</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T12:04:17.111Z</news:publication_date>
+      <news:title>Berlin Arrests Islamist Ahead of Breitscheidplatz Attack Anniversary</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/bfa535ab-0d6b-4e75-25a1-dbd17e1f3400/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/afd-ban-dobrindt-rejects-federal-state-review-commission</loc>
     <news:news>
       <news:publication>

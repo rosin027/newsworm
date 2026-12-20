@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/afd-ban-dobrindt-rejects-federal-state-review-commission</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T10:10:38.707Z</news:publication_date>
+      <news:title>AfD Ban: Dobrindt Rejects Federal-State Review Commission</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/2f8b17ed-54f6-49fe-8c13-e4c31e029200/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/germany-announces-new-health-insurance-reforms-for-2027</loc>
     <news:news>
       <news:publication>
@@ -90,21 +105,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/25b13876-a3d7-4dea-9842-e607d0a40400/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/fuel-price-cap-in-germany-new-rules-start-in-january</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T10:03:32.969Z</news:publication_date>
-      <news:title>Fuel Price Cap in Germany: New Rules Start in January</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/f48ce47b-06c5-4414-e0e3-88c2a06e6a00/OpenGraph</image:loc>
     </image:image>
   </url>
 

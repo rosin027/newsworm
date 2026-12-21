@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/germany-weak-christmas-sales-retailers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:12:58.905Z</news:publication_date>
+      <news:title>Sluggish Christmas Sales Disappoint Retailers in Germany</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/d3b99099-ffb1-401f-c6a3-2f50c783e100/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/germany-plans-ticket-barriers-at-train-stations</loc>
     <news:news>
       <news:publication>
@@ -90,21 +105,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/4da1ca26-3eab-4a00-d4c7-f7e4a0672500/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/cdu-csu-spd-and-greens-nominate-aigner-for-german-presidency</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T08:12:23.960Z</news:publication_date>
-      <news:title>CDU/CSU, SPD and Greens Nominate Aigner for German Presidency</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/6578f838-5e89-402b-1edc-6b336fea8300/OpenGraph</image:loc>
     </image:image>
   </url>
 

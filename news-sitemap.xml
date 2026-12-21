@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/christmas-traffic-in-germany-adac-expects-autobahn-traffic-jams</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T12:31:29.781Z</news:publication_date>
+      <news:title>Christmas Traffic in Germany: ADAC Expects Autobahn Traffic Jams</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/c6203298-3b57-4bb0-3966-1cebf0faca00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/second-hand-products-gain-popularity-in-germany</loc>
     <news:news>
       <news:publication>

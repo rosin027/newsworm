@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/germany-plans-ticket-barriers-at-train-stations</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T07:47:32.408Z</news:publication_date>
+      <news:title>Germany Plans Ticket Barriers at Train Stations</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/5bd893e7-8b90-400e-a65a-83aef8dfc100/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/berlin-arrests-islamist-ahead-of-breitscheidplatz-attack-anniversary</loc>
     <news:news>
       <news:publication>

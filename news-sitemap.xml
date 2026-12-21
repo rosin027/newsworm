@@ -93,19 +93,4 @@
     </image:image>
   </url>
 
-  <url>
-    <loc>https://www.newsworm.de/news/two-killed-in-ice-train-and-car-collision-near-potsdam</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T08:41:32.940Z</news:publication_date>
-      <news:title>Two Killed in ICE Train and Car Collision Near Potsdam</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/4da1ca26-3eab-4a00-d4c7-f7e4a0672500/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
 </urlset>

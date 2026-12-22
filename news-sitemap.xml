@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/merz-rejects-bundesrats-call-for-working-group-on-afd-ban</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T09:04:08.144Z</news:publication_date>
+      <news:title>Merz Rejects Bundesrat&apos;s Call for Working Group on AfD Ban</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/9e59331a-fcd6-47a9-1510-2340b6487600/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/w-strike-january-2027-ig-metall</loc>
     <news:news>
       <news:publication>

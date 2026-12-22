@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/telephone-sick-notes-in-germany-abolition-plans-uncertain</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T11:12:07.377Z</news:publication_date>
+      <news:title>Telephone Sick Notes in Germany: Abolition Plans Uncertain</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/e7024192-c753-43b9-5357-e60860956700/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/merz-rejects-bundesrats-call-for-working-group-on-afd-ban</loc>
     <news:news>
       <news:publication>
@@ -105,51 +120,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/5bd893e7-8b90-400e-a65a-83aef8dfc100/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/berlin-arrests-islamist-ahead-of-breitscheidplatz-attack-anniversary</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T12:04:17.111Z</news:publication_date>
-      <news:title>Berlin Arrests Islamist Ahead of Breitscheidplatz Attack Anniversary</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/bfa535ab-0d6b-4e75-25a1-dbd17e1f3400/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/afd-ban-dobrindt-rejects-federal-state-review-commission</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T10:10:38.707Z</news:publication_date>
-      <news:title>AfD Ban: Dobrindt Rejects Federal-State Review Commission</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/2f8b17ed-54f6-49fe-8c13-e4c31e029200/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/germany-announces-new-health-insurance-reforms-for-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T09:11:22.050Z</news:publication_date>
-      <news:title>Germany Announces New Health Insurance Reforms for 2027</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/d01bb6da-1e4a-4771-276f-a1d4ade16300/OpenGraph</image:loc>
     </image:image>
   </url>
 

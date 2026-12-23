@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/germany-changes-january-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T22:33:02.803Z</news:publication_date>
+      <news:title>What Is Changing in Germany in January 2027?</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/bc2e7066-a0a9-4382-61d4-94a1e1af2a00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/german-dax-record-dividends-2027</loc>
     <news:news>
       <news:publication>

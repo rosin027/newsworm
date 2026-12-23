@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/germany-digital-wallet-d-you-launch</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T16:41:55.956Z</news:publication_date>
+      <news:title>Germany&apos;s Digital Wallet d-you Launches on 2 January</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/39fcf795-fbee-4a67-5bbd-4505ee0dbf00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/fixed-term-contracts-in-germany-hit-young-workers-hardest</loc>
     <news:news>
       <news:publication>
@@ -120,36 +135,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/e0160c71-a744-404c-50b0-63c3627c4700/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/christmas-traffic-in-germany-adac-expects-autobahn-traffic-jams</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T12:31:29.781Z</news:publication_date>
-      <news:title>Christmas Traffic in Germany: ADAC Expects Autobahn Traffic Jams</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/c6203298-3b57-4bb0-3966-1cebf0faca00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/second-hand-products-gain-popularity-in-germany</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T12:18:26.706Z</news:publication_date>
-      <news:title>Second-Hand Products Gain Popularity in Germany</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/0549f046-2441-4798-4052-90ac80607b00/OpenGraph</image:loc>
     </image:image>
   </url>
 

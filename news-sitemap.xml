@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/german-dax-record-dividends-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T16:51:08.451Z</news:publication_date>
+      <news:title>German DAX Companies Set to Pay Record ?58.4 Billion in Dividends in 2027</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/394ee17a-f9ba-4612-6dea-5087e0b84800/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/germany-digital-wallet-d-you-launch</loc>
     <news:news>
       <news:publication>

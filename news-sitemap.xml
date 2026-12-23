@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/germany-private-pension-savings-plans-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T08:38:11.484Z</news:publication_date>
+      <news:title>Germany Launches New State-Subsidised Private Pension Scheme in 2027</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/abdf3127-e7d6-4c2d-ed6d-943ef7ed1400/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/hesse-deports-second-suspect-after-riots-following-gen-z-protests</loc>
     <news:news>
       <news:publication>
@@ -105,36 +120,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/0549f046-2441-4798-4052-90ac80607b00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/germany-weak-christmas-sales-retailers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T08:12:58.905Z</news:publication_date>
-      <news:title>Sluggish Christmas Sales Disappoint Retailers in Germany</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/d3b99099-ffb1-401f-c6a3-2f50c783e100/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/germany-plans-ticket-barriers-at-train-stations</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21T07:47:32.408Z</news:publication_date>
-      <news:title>Germany Plans Ticket Barriers at Train Stations</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/5bd893e7-8b90-400e-a65a-83aef8dfc100/OpenGraph</image:loc>
     </image:image>
   </url>
 

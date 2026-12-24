@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/flexiblere-grenzkontrollen-ab-januar-spd-begrusst-entscheidung-von-dobrindt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T08:40:13.997Z</news:publication_date>
+      <news:title>Germany to Make Border Checks More Flexible From January</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/e14832fa-6eb7-47db-d6cb-ca8544baca00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/germany-changes-january-2027</loc>
     <news:news>
       <news:publication>
@@ -135,36 +150,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/9e59331a-fcd6-47a9-1510-2340b6487600/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/w-strike-january-2027-ig-metall</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T08:29:20.566Z</news:publication_date>
-      <news:title>IG Metall to Call Warning Strikes at Volkswagen in January</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/f0234240-683e-4548-2eb9-ef1e61d08600/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/thuringia-school-attack-three-injured-teen-arrested</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T07:27:01.912Z</news:publication_date>
-      <news:title>Thuringia School Attack: Three Injured, Teen Arrested</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/e0160c71-a744-404c-50b0-63c3627c4700/OpenGraph</image:loc>
     </image:image>
   </url>
 

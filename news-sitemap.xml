@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/germany-work-permits-2027-how-much-youll-need-to-earn</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T12:19:29.889Z</news:publication_date>
+      <news:title>Germany Work Permits 2027: How Much You&apos;ll Need to Earn</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/be158a7c-8fe4-48fe-939f-57e3d38b7900/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/can-you-return-unwanted-christmas-gifts-in-germany</loc>
     <news:news>
       <news:publication>
@@ -90,21 +105,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/39fcf795-fbee-4a67-5bbd-4505ee0dbf00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/fixed-term-contracts-in-germany-hit-young-workers-hardest</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T12:13:03.471Z</news:publication_date>
-      <news:title>Fixed-Term Contracts in Germany Hit Young Workers Hardest</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/caae1b22-6bea-4f69-e69b-c6192679cc00/OpenGraph</image:loc>
     </image:image>
   </url>
 

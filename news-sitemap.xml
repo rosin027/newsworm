@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/wildberger-ai-jobs-warning-us-china</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T08:36:37.034Z</news:publication_date>
+      <news:title>AI in Europe: German Minister Warns Against Too Much Regulation</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/eeebf93b-2391-431f-cf18-3f87616dfa00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/christmas-holidays-in-germany</loc>
     <news:news>
       <news:publication>
@@ -90,21 +105,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/e14832fa-6eb7-47db-d6cb-ca8544baca00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/germany-changes-january-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T22:33:02.803Z</news:publication_date>
-      <news:title>What Is Changing in Germany in January 2027?</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/bc2e7066-a0a9-4382-61d4-94a1e1af2a00/OpenGraph</image:loc>
     </image:image>
   </url>
 

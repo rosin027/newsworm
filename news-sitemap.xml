@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/fireworks-ban-germany-nabu-states</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:50:32.091Z</news:publication_date>
+      <news:title>Fireworks Ban in Germany: NABU Wants States to Decide</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/dbee6204-f92a-4525-efd1-16fba207e100/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/syrian-mother-daughter-deported-munich-airport</loc>
     <news:news>
       <news:publication>

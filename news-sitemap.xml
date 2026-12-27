@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/syrian-mother-daughter-deported-munich-airport</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T10:38:01.913Z</news:publication_date>
+      <news:title>Syrian Mother and Daughter Deported After Weeks at Munich Airport</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/14ad1aac-709c-4f26-ef08-725c2cd14400/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/wildberger-ai-jobs-warning-us-china</loc>
     <news:news>
       <news:publication>
@@ -60,21 +75,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/be158a7c-8fe4-48fe-939f-57e3d38b7900/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/can-you-return-unwanted-christmas-gifts-in-germany</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T10:31:35.023Z</news:publication_date>
-      <news:title>Can You Return Unwanted Christmas Gifts in Germany?</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/500a9722-7699-49ed-e956-f6e2371aa500/OpenGraph</image:loc>
     </image:image>
   </url>
 

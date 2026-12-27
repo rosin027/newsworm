@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/zelensky-warns-massive-russian-strike-new-year</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27T17:26:44.576Z</news:publication_date>
+      <news:title>Zelensky Warns of Russian Strikes Before New Year</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/84174cf3-b887-4817-16dd-fa8e96a88900/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/julich-house-explosion-homemade-explosives</loc>
     <news:news>
       <news:publication>

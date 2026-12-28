@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/germany-doubts-us-strike-on-cuba-complies-with-international-law</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T14:11:56.433Z</news:publication_date>
+      <news:title>Germany Doubts US Strike on Cuba Complies With International Law</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/c66399f2-c9d7-4e14-c3ee-91b6ee6d2700/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/refugees-on-basic-income-support-in-germany-fall-sharply</loc>
     <news:news>
       <news:publication>

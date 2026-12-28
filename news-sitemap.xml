@@ -4,14 +4,14 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
-    <loc>https://www.newsworm.de/news/trump-announces-us-precision-strike-on-cuba</loc>
+    <loc>https://www.newsworm.de/news/us-strikes-cuba-trump-says-havana-drone-facility-destroyed</loc>
     <news:news>
       <news:publication>
         <news:name>Newsworm.de</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-28T08:59:46.590Z</news:publication_date>
-      <news:title>Trump announces US &apos;precision&apos; strike on Cuba</news:title>
+      <news:title>US Strikes Cuba: Trump Says Havana Drone Facility Destroyed</news:title>
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/72729ea1-8171-403e-5f1a-30ef88593e00/OpenGraph</image:loc>

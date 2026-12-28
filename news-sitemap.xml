@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/refugees-on-basic-income-support-in-germany-fall-sharply</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T14:00:44.136Z</news:publication_date>
+      <news:title>Refugees on Basic Income Support in Germany Fall Sharply</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/b2ecc28d-f6e8-458b-0740-6abcad6eb600/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/leverkusen-alkenrath-apartment-building-collapse</loc>
     <news:news>
       <news:publication>

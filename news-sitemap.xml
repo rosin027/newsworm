@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/leverkusen-alkenrath-building-collapse</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T11:50:11.654Z</news:publication_date>
+      <news:title>Leverkusen Building Collapse: Rescuers Search for Missing People</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/0c878ee0-e90a-4686-037b-dbace23e3500/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/german-economy-2027-job-cuts-business</loc>
     <news:news>
       <news:publication>

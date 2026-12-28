@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/trump-announces-us-precision-strike-on-cuba</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T08:59:46.590Z</news:publication_date>
+      <news:title>Trump announces US &apos;precision&apos; strike on Cuba</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/72729ea1-8171-403e-5f1a-30ef88593e00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/zelensky-warns-massive-russian-strike-new-year</loc>
     <news:news>
       <news:publication>
@@ -60,36 +75,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/14ad1aac-709c-4f26-ef08-725c2cd14400/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/wildberger-ai-jobs-warning-us-china</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T08:36:37.034Z</news:publication_date>
-      <news:title>AI in Europe: German Minister Warns Against Too Much Regulation</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/eeebf93b-2391-431f-cf18-3f87616dfa00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/christmas-holidays-in-germany</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T17:52:20.294Z</news:publication_date>
-      <news:title>Christmas in Germany: Why It Has Two Public Holidays</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/c3bf3644-f00d-4f26-4252-ccd8dd566400/OpenGraph</image:loc>
     </image:image>
   </url>
 

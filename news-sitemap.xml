@@ -4,6 +4,51 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/german-economy-2027-job-cuts-2af6d</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T10:14:08.933Z</news:publication_date>
+      <news:title>German Economy 2027: Optimism Grows, but Job Cuts Continue</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/0b819d87-4f1b-4ec8-fcdb-5e6738e42200/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.newsworm.de/news/german-economy-2027-job-cuts-100ae</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T10:14:08.057Z</news:publication_date>
+      <news:title>German Economy 2027: Optimism Grows, but Job Cuts Continue</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/49db9281-02a5-4532-eb8a-5e654646c600/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.newsworm.de/news/german-economy-2027-job-cuts</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T10:14:07.689Z</news:publication_date>
+      <news:title>German Economy 2027: Optimism Grows, but Job Cuts Continue</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/0fa0426a-f599-40f3-c7b9-41109c94cb00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/deutsche-bahn-christmas-travel-punctuality</loc>
     <news:news>
       <news:publication>

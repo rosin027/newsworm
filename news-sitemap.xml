@@ -26,7 +26,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-29T13:12:30.748Z</news:publication_date>
-      <news:title>Germany?s Christmas Post Offices Receive 500,000 Letters From Children</news:title>
+      <news:title>Germany Receives Christmas Letters From Over 500,000 Children</news:title>
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/db850a27-f3d4-4777-0697-2fe062878d00/OpenGraph</image:loc>
@@ -180,21 +180,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/84174cf3-b887-4817-16dd-fa8e96a88900/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/julich-house-explosion-homemade-explosives</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T16:23:44.044Z</news:publication_date>
-      <news:title>J?lich House Explosion: Police Find Homemade Explosives</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/8658afd9-e2e9-4d3e-5085-a9d78bad9c00/OpenGraph</image:loc>
     </image:image>
   </url>
 

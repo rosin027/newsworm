@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/new-years-resolutions-2027-less-stress-tops-the-list-in-germany</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T10:16:45.767Z</news:publication_date>
+      <news:title>New Year&apos;s Resolutions 2027: Less Stress Tops the List in Germany</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/e3923993-5b25-4c75-6778-4a82710ea400/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/leverkusen-apartment-building-collapse-eight-dead</loc>
     <news:news>
       <news:publication>
@@ -135,36 +150,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/0c878ee0-e90a-4686-037b-dbace23e3500/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/german-economy-2027-job-cuts-business</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T10:14:08.933Z</news:publication_date>
-      <news:title>German Economy 2027: Optimism Grows, but Job Cuts Continue</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/0b819d87-4f1b-4ec8-fcdb-5e6738e42200/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/deutsche-bahn-christmas-travel-punctuality</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T09:27:59.535Z</news:publication_date>
-      <news:title>Deutsche Bahn: More Passengers, Better Punctuality at Christmas</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/b7f15194-1d21-47ce-ec27-2861da3edd00/OpenGraph</image:loc>
     </image:image>
   </url>
 

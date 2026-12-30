@@ -138,19 +138,4 @@
     </image:image>
   </url>
 
-  <url>
-    <loc>https://www.newsworm.de/news/leverkusen-alkenrath-apartment-building-collapse</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T11:50:11.654Z</news:publication_date>
-      <news:title>Leverkusen Apartment Building Collapse: One Dead, Several Missing</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/0c878ee0-e90a-4686-037b-dbace23e3500/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
 </urlset>

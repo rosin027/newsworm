@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/leverkusen-apartment-building-collapse-eight-dead</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T09:17:15.772Z</news:publication_date>
+      <news:title>Leverkusen Building Collapse: Death Toll Rises to Eight</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/b316bce3-5e3f-444d-e3c8-fa11ab611b00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/germany-fuel-prices-petrol-diesel-rise</loc>
     <news:news>
       <news:publication>
@@ -150,36 +165,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/b7f15194-1d21-47ce-ec27-2861da3edd00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/cuba-vows-no-surrender-trump-strikes</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T08:59:46.590Z</news:publication_date>
-      <news:title>Cuba Defiant as Trump Threatens More US Attacks</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/22850a2d-1522-4cfb-836d-3690e24b3a00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/zelensky-warns-massive-russian-strike-new-year</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T17:26:44.576Z</news:publication_date>
-      <news:title>Zelensky Warns of Russian Strikes Before New Year</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/84174cf3-b887-4817-16dd-fa8e96a88900/OpenGraph</image:loc>
     </image:image>
   </url>
 

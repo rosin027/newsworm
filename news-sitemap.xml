@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/merz-asks-citizens-to-be-patient-with-his-government</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T23:50:53.813Z</news:publication_date>
+      <news:title>Merz Asks Citizens to Be Patient With His Government</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/5135a46d-cdf8-419c-e89f-17a17e710200/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/germany-fuel-prices-rise-january-tax-discount-ends</loc>
     <news:news>
       <news:publication>

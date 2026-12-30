@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/new-years-eve-hospitals-germany</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T15:31:18.312Z</news:publication_date>
+      <news:title>Hospitals Brace for New Year&apos;s Eve Patient Surge in Germany</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/92316b2b-d0b9-41e1-eba8-78a7171e7d00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/germany-new-years-eve-security-police-warning</loc>
     <news:news>
       <news:publication>
@@ -105,51 +120,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/560d9255-ed80-4407-8c2a-e4192195d000/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/cuba-flight-ban-us-eu-airlines</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T15:15:19.763Z</news:publication_date>
-      <news:title>US and EU Ban Airlines From Flying To or Over Cuba After Attacks</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/6c9d9f27-20f4-4024-c051-2e394b866f00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/germany-doubts-us-strike-on-cuba-complies-with-international-law</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T14:11:56.433Z</news:publication_date>
-      <news:title>Germany Doubts US Strike on Cuba Complies With International Law</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/c66399f2-c9d7-4e14-c3ee-91b6ee6d2700/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/refugees-on-basic-income-support-in-germany-fall-sharply</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T14:00:44.136Z</news:publication_date>
-      <news:title>Refugees on Basic Income Support in Germany Fall Sharply</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/b2ecc28d-f6e8-458b-0740-6abcad6eb600/OpenGraph</image:loc>
     </image:image>
   </url>
 

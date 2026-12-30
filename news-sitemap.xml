@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/germany-fuel-prices-rise-january-tax-discount-ends</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T17:35:09.370Z</news:publication_date>
+      <news:title>Fuel Prices Rise in Germany: ADAC Urges Drivers to Refuel Now</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/31b3ebef-6baa-4e11-11bd-32412a5be600/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/hospitals-brace-for-new-years-eve-patient-surge-in-germany</loc>
     <news:news>
       <news:publication>

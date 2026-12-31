@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/deutsche-bahn-more-comfort-no-punctuality-improvement-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T10:42:41.439Z</news:publication_date>
+      <news:title>Deutsche Bahn CEO Promises More Comfort, Not Punctuality</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/8ab4fc24-9b66-4d5b-c9eb-c45704613800/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/merz-asks-citizens-to-be-patient-with-his-government</loc>
     <news:news>
       <news:publication>
@@ -135,21 +150,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/b3f314f0-e9e5-453d-65fe-7e4e8c682300/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/new-years-eve-in-germany-fireworks-rules-bans-and-fines</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T10:25:24.550Z</news:publication_date>
-      <news:title>New Year&apos;s Eve in Germany: Fireworks Rules, Bans and Fines</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/560d9255-ed80-4407-8c2a-e4192195d000/OpenGraph</image:loc>
     </image:image>
   </url>
 

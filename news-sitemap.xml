@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/world-population-8-34-billion-growth-slows</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T11:53:20.933Z</news:publication_date>
+      <news:title>World Population Hits 8.34 Billion, Growth Continues to Slow</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/f9f3bd5b-008d-4d9d-bb50-89a2c1703700/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/deutsche-bahn-more-comfort-no-punctuality-improvement-2027</loc>
     <news:news>
       <news:publication>
@@ -135,21 +150,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/db850a27-f3d4-4777-0697-2fe062878d00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/germany-minimum-wage-increase-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T11:45:57.460Z</news:publication_date>
-      <news:title>Germany?s Minimum Wage Rises to ?14.60 Per Hour in 2027</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/b3f314f0-e9e5-453d-65fe-7e4e8c682300/OpenGraph</image:loc>
     </image:image>
   </url>
 

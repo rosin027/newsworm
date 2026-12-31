@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/germany-fireworks-incidents-before-new-year</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T12:45:11.864Z</news:publication_date>
+      <news:title>Fireworks Incidents Ahead of New Year&apos;s Eve: Police Attacked</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/87c67e77-df63-4f64-938d-68e68885ef00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/world-population-8-34-billion-growth-slows</loc>
     <news:news>
       <news:publication>

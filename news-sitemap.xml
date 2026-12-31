@@ -138,34 +138,4 @@
     </image:image>
   </url>
 
-  <url>
-    <loc>https://www.newsworm.de/news/germany-fuel-prices-petrol-diesel-rise</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T14:12:15.234Z</news:publication_date>
-      <news:title>Fuel Prices in Germany Could Rise by Up to 30 Cents in January</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/2c78cbb6-1a46-4652-3983-e6c89d056400/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/german-christmas-post-offices-get-500-000-letters</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T13:12:30.748Z</news:publication_date>
-      <news:title>Germany Receives Christmas Letters From Over 500,000 Children</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/db850a27-f3d4-4777-0697-2fe062878d00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
 </urlset>

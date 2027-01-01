@@ -108,49 +108,4 @@
     </image:image>
   </url>
 
-  <url>
-    <loc>https://www.newsworm.de/news/germany-fuel-prices-rise-january-tax-discount-ends</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T17:35:09.370Z</news:publication_date>
-      <news:title>Fuel Prices Rise in Germany: ADAC Urges Drivers to Refuel Now</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/31b3ebef-6baa-4e11-11bd-32412a5be600/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/hospitals-brace-for-new-years-eve-patient-surge-in-germany</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T15:31:18.312Z</news:publication_date>
-      <news:title>Hospitals Brace for New Year&apos;s Eve Patient Surge in Germany</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/92316b2b-d0b9-41e1-eba8-78a7171e7d00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/germany-new-years-eve-security-police-warning</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:54:15.676Z</news:publication_date>
-      <news:title>New Year&apos;s Eve in Germany: Police Union Warns of Planned Chaos</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/22f77d12-ba8f-4db4-131e-67cdf50c8d00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
 </urlset>

@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/3-germany-fuel-prices-jump-new-year-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T10:26:51.035Z</news:publication_date>
+      <news:title>Fuel Prices Rise in Germany as Tax Discount Ends</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/ad7b8ff5-27b6-45bc-3da4-bc0c25c71b00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/world-welcomes-2027-with-hopes-and-reflection</loc>
     <news:news>
       <news:publication>
@@ -135,21 +150,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/22f77d12-ba8f-4db4-131e-67cdf50c8d00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/new-years-resolutions-2027-less-stress-tops-the-list-in-germany</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T10:16:45.767Z</news:publication_date>
-      <news:title>New Year&apos;s Resolutions 2027: Less Stress Tops the List in Germany</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/e3923993-5b25-4c75-6778-4a82710ea400/OpenGraph</image:loc>
     </image:image>
   </url>
 

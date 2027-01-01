@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/new-year-2027-germany-fatal-fireworks-accident-attacks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T07:52:05.494Z</news:publication_date>
+      <news:title>Fireworks Attacks and Fatal Accident Mar New Year&apos;s Eve in Germany</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/97e2e6aa-9db2-495a-a415-30835032ed00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/germany-fireworks-incidents-before-new-year</loc>
     <news:news>
       <news:publication>

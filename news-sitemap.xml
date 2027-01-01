@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/world-welcomes-2027-with-hopes-and-reflection</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T09:23:50.088Z</news:publication_date>
+      <news:title>World Welcomes 2027 with Hopes and Reflection</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/13b04191-5def-4bd7-da1b-503659c97e00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/new-year-2027-germany-fatal-fireworks-accident-attacks</loc>
     <news:news>
       <news:publication>
@@ -135,21 +150,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/e3923993-5b25-4c75-6778-4a82710ea400/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/leverkusen-apartment-building-collapse-eight-dead</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T09:17:15.772Z</news:publication_date>
-      <news:title>Leverkusen Building Collapse: Death Toll Rises to Eight</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/b316bce3-5e3f-444d-e3c8-fa11ab611b00/OpenGraph</image:loc>
     </image:image>
   </url>
 

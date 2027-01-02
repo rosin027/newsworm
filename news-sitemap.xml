@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/lufthansa-suspends-flights-to-six-middle-eastern-cities</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T09:59:17.307Z</news:publication_date>
+      <news:title>Lufthansa Suspends Flights to Six Middle Eastern Cities</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/cce620f0-d041-4bcf-15a1-fb2a830bc600/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/storm-lotta-brings-severe-gusts-and-snow-to-germany</loc>
     <news:news>
       <news:publication>

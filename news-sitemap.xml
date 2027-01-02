@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/storm-lotta-brings-severe-gusts-and-snow-to-germany</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T08:34:21.886Z</news:publication_date>
+      <news:title>Storm Lotta Brings Severe Gusts and Snow to Germany</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/37965297-bfa6-4aa3-4b8a-c4c1146cb600/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/csu-headscarf-ban-schools-across-germany</loc>
     <news:news>
       <news:publication>

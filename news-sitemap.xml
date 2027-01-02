@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/us-and-israel-launch-massive-new-attacks-on-iran</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T06:55:18.114Z</news:publication_date>
+      <news:title>US and Israel Launch Massive New Attacks on Iran</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/cd277e00-cd5d-4c20-7ab6-b296cc89cd00/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/3-germany-fuel-prices-jump-new-year-2027</loc>
     <news:news>
       <news:publication>
@@ -90,21 +105,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/8ab4fc24-9b66-4d5b-c9eb-c45704613800/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/merz-asks-citizens-to-be-patient-with-his-government</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T23:50:53.813Z</news:publication_date>
-      <news:title>Merz Asks Citizens to Be Patient With His Government</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/5135a46d-cdf8-419c-e89f-17a17e710200/OpenGraph</image:loc>
     </image:image>
   </url>
 

@@ -4,6 +4,21 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
+    <loc>https://www.newsworm.de/news/fuel-price-cap-in-germany-coalition-admits-limited-relief</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newsworm.de</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T12:18:04.326Z</news:publication_date>
+      <news:title>Fuel Price Cap in Germany: Coalition Admits Limited Relief</news:title>
+    </news:news>
+    <image:image>
+      <image:loc>https://images.newsworm.de/bddfbb86-bd61-4706-85e2-3b1cd0640700/OpenGraph</image:loc>
+    </image:image>
+  </url>
+
+  <url>
     <loc>https://www.newsworm.de/news/lufthansa-suspends-flights-to-six-middle-eastern-cities</loc>
     <news:news>
       <news:publication>
@@ -120,36 +135,6 @@
     </news:news>
     <image:image>
       <image:loc>https://images.newsworm.de/87c67e77-df63-4f64-938d-68e68885ef00/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/world-population-8-34-billion-growth-slows</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T11:53:20.933Z</news:publication_date>
-      <news:title>World Population Hits 8.34 Billion, Growth Continues to Slow</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/f9f3bd5b-008d-4d9d-bb50-89a2c1703700/OpenGraph</image:loc>
-    </image:image>
-  </url>
-
-  <url>
-    <loc>https://www.newsworm.de/news/deutsche-bahn-more-comfort-no-punctuality-improvement-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newsworm.de</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T10:42:41.439Z</news:publication_date>
-      <news:title>Deutsche Bahn CEO Promises More Comfort, Not Punctuality</news:title>
-    </news:news>
-    <image:image>
-      <image:loc>https://images.newsworm.de/8ab4fc24-9b66-4d5b-c9eb-c45704613800/OpenGraph</image:loc>
     </image:image>
   </url>
 
